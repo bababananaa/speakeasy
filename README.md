@@ -28,3 +28,21 @@ npm run eval:phase0 -- /path/to/resume.txt "Example Company" llama3.1:8b
 ```
 
 If Ollama is not running or the model is not available, the request will fail with a clear error.
+
+## Push to GitHub
+
+To push this repository to a new GitHub repo, run:
+
+```bash
+git remote add origin git@github.com:<your-username>/speakeasy.git
+git branch -M main
+git push -u origin main
+```
+
+If you prefer HTTPS:
+
+```bash
+git remote add origin https://github.com/<your-username>/speakeasy.git
+git branch -M main
+git push -u origin main
+```
